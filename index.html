@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ミチクサ — 興味と関係性でつながる安心SNS（UI/UXリデザイン・プロトタイプ）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stage">
+  <aside class="notes" aria-label="設計メモ">
+    <div><div class="eyebrow">CASE STUDY ・ UI/UX REDESIGN</div>
+      <h1 style="margin-top:10px">ミチクサ<br><span style="font-size:16px;font-weight:500">興味と関係性でつながる安心SNS</span></h1></div>
+    <p class="lead">Figmaで設計した画面を、そのまま触れるアプリにしました。余白・文字サイズ・色・アイコンはFigmaの実測値と元データを使い、仕様書の要件とiOS 26のトレンド（Liquid Glass）を加えています。</p>
+    <span class="fict">※ 架空のアプリです。社名・人物・数値はすべて想定です</span>
+    <div class="jump"><span class="label">主要フロー</span>
+      <button data-jump="flow1">① 初回起動 → ホーム</button><button data-jump="flow2">② 初投稿</button><button data-jump="flow3">③ 通知から返信</button></div>
+    <div class="jump"><span class="label">画面へ移動（★＝高解像度の12画面）</span>
+      <button data-jump="interests">興味選択★</button><button data-jump="follow">おすすめフォロー★</button><button data-jump="home-follow">フォロー★</button><button data-jump="home-recommend">おすすめ★</button><button data-jump="home-empty">空の状態★</button><button data-jump="home-topic">話題</button><button data-jump="post">投稿詳細★</button><button data-jump="scope">返信範囲★</button><button data-jump="search">検索</button><button data-jump="results">検索結果</button><button data-jump="notif-you">あなた宛て★</button><button data-jump="profile">プロフィール★</button><button data-jump="user">他者プロフィール</button><button data-jump="settings">設定トップ★</button><button data-jump="privacy">プライバシー★</button><button data-jump="dark">ダークモード切替</button></div>
+    <div id="notes-body" aria-live="polite"></div>
+    <div class="note-card" style="font-size:13px;line-height:1.8"><h2 style="font-size:15px">トレンドの取り入れ方</h2>
+      <ul>
+        <li>Liquid Glass はナビゲーション層だけ：タブバー、戻る・メニューの丸ボタン、メニュー、シート（Apple HIG「コンテンツ層には使わない」に準拠）</li>
+        <li>スクロールでタブバーが小さくなり、ヘッダーのロゴが隠れる（iOS 26／Figmaのジェスチャー画面）</li>
+        <li>…メニューはボタンの位置から開くガラスのポップオーバー。長押しでも同じメニュー</li>
+        <li>シートは画面の端から浮かせた角丸36pxのガラス</li>
+        <li>本文カードは不透明に近い面にして、文字のコントラスト4.5:1を守る</li>
+      </ul></div>
+  </aside>
+  <div class="device"><div class="screen" id="screen">
+    <div id="statusbar-slot"></div>
+    <div id="app"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </div></div>
+</div>
+<script src="icons.js"></script>
+<script src="data.js"></script>
+<script src="notes.js"></script>
+<script src="liquid.js"></script>
+<script src="app.js"></script>
+<p style="position:fixed;left:12px;bottom:8px;z-index:9999;margin:0;font:11px/1.5 sans-serif;color:#8a8f8c;pointer-events:none;">※ ポートフォリオ用の架空のアプリです</p>
+</body>
+</html>
